@@ -4,9 +4,9 @@ import Link from "next/link";
 const rooms = [
   { name: "Royal Suite", price: "$890", size: "120 m²", bed: "King Bed + Private Pool", image: "/images/1.webp", desc: "Ultimate luxury with private pool and butler service" },
   { name: "Executive Suite", price: "$490", size: "75 m²", bed: "King Bed + Living", image: "/images/2.avif", desc: "Spacious suite with separate living area" },
-  { name: "Deluxe Room", price: "$290", size: "45 m²", bed: "Queen Bed", image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=600&fit=crop", desc: "Elegant room with city views" },
+  { name: "Deluxe Room", price: "$290", size: "45 m²", bed: "Queen Bed", image: "/images/polrm.jpg", desc: "Elegant room with city views" },
   { name: "Presidential Villa", price: "$1,290", size: "250 m²", bed: "2 King + Private Butler", image: "https://images.unsplash.com/photo-1582719500960-5c9b0bef8e0f?w=800&h=600&fit=crop", desc: "Exclusive villa with private garden and pool" },
-  { name: "Harbour View Room", price: "$350", size: "55 m²", bed: "King Bed", image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop", desc: "Breathtaking ocean views" },
+  { name: "Harbour View Room", price: "$350", size: "55 m²", bed: "King Bed", image: "/images/poolrm.jpg", desc: "Breathtaking ocean views" },
   { name: "Family Suite", price: "$420", size: "85 m²", bed: "2 Queen Beds", image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=600&fit=crop", desc: "Perfect for families with extra space" },
 ];
 

@@ -31,7 +31,7 @@ export default function HomePage() {
   const rooms = [
     { name: "Royal Suite", price: "$890", size: "120 m²", bed: "King Bed + Private Pool", image: "/images/3.avif" },
     { name: "Executive Suite", price: "$490", size: "75 m²", bed: "King Bed + Living", image: "/images/2.avif" },
-    { name: "Deluxe Room", price: "$290", size: "45 m²", bed: "Queen Bed", image: "/images/room5.avif" },
+    { name: "Deluxe Room", price: "$290", size: "45 m²", bed: "Queen Bed", image: "/images/poolrm.jpg" },
     { name: "Presidential Villa", price: "$1,290", size: "250 m²", bed: "2 King + Private Butler", image: "/images/room6.webp" },
   ];
 
